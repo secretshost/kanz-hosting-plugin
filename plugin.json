@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "kanz-hosting",
+  "displayName": "KANZ Hosting",
+  "version": "1.0.1",
+  "description": "Run your KANZ Hosting Minecraft servers by chat: status, console, files, plugins, modpacks, maps, players, backups and invoices.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Why does my KANZ server keep stopping?",
+    "Install LuckPerms on my server and restart it",
+    "Take a backup of my Minecraft server"
+  ],
+  "author": {
+    "name": "KANZ Hosting",
+    "email": "support@kanzhosting.com",
+    "url": "https://kanzhosting.com"
+  },
+  "homepage": "https://kanzhosting.com/en/guides/ai-assistant/",
+  "repository": "https://github.com/secretshost/kanz-hosting-plugin",
+  "license": "Proprietary",
+  "keywords": [
+    "minecraft",
+    "game-server",
+    "hosting",
+    "plugins",
+    "modpacks",
+    "server-management"
+  ]
+}
