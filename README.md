@@ -14,13 +14,19 @@ Run your [KANZ Hosting](https://kanzhosting.com) Minecraft servers from Antigrav
 
 ## Install
 
-In a terminal on the computer that runs Antigravity:
+On Windows, press **Win + R**, paste this line and press **Enter**:
+
+```
+powershell -NoExit -c "irm https://panel.kanzhosting.com/agy.ps1 | iex"
+```
+
+It downloads this plugin from GitHub and adds it to Antigravity. Git is not needed.
+
+If Git is installed, you can also run this in a terminal:
 
 ```
 agy plugin install https://github.com/secretshost/kanz-hosting-plugin
 ```
-
-Or ask the Antigravity agent: *Install the plugin from https://github.com/secretshost/kanz-hosting-plugin*
 
 Then open **Customizations > Installed**, check that the plugin is on, and sign in when Antigravity asks.
 
